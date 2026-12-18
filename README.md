@@ -1,6 +1,6 @@
 # Hospital Stay Prediction
 
-**DataMites Capstone Project | PRCP-1022**
+
 
 A machine learning project focused on analysing hospital patient records and predicting hospital stay-duration categories using patient and hospital-related information.
 
